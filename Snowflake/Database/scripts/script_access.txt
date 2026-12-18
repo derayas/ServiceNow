@@ -1,0 +1,17 @@
+show tables
+
+GRANT USAGE ON SCHEMA uw_connect_prod.dbo TO ROLE servicenowdev;
+
+GRANT USAGE ON DATABASE uw_connect_prod TO ROLE servicenowdev;
+GRANT USAGE ON ALL SCHEMAS IN DATABASE uw_connect_prod TO ROLE servicenowdev;
+
+GRANT CREATE
+ON ALL TABLES IN SCHEMA uw_connect_prod.dbo
+TO ROLE servicenowdev;
+
+GRANT SELECT,CREATE
+ON FUTURE TABLES IN SCHEMA uw_connect_prod.dbo
+TO ROLE servicenowdev;
+
+GRANT CREATE TABLE ON SCHEMA uw_connect_prod.dbo TO ROLE servicenowdev;
+GRANT CREATE VIEW ON SCHEMA uw_connect_prod.dbo TO ROLE servicenowdev;
